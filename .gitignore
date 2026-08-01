@@ -11,3 +11,4 @@ data-analysis/raw/
 *.ckpt
 *.pt
 *.pth
+.firecrawl/
