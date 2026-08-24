@@ -1,0 +1,16 @@
+---
+description: Traceable scientific claims and evidence boundaries
+globs: "{literature,writing,simulation,course-prep}/**/*.md"
+alwaysApply: false
+---
+
+# Scientific evidence
+
+- Never invent citations, metadata, measurements, or source access.
+- Prefer primary literature and authoritative data sources.
+- Distinguish observation, inference, speculation, and model output.
+- Preserve boundary conditions, material state, measurement regime, and uncertainty when transferring a claim.
+- Do not treat a title or abstract as full-text verification. Mark inaccessible evidence **Not verified**.
+- Do not conflate conductivity, tracer diffusivity, chemical diffusion, reaction kinetics, or electronic leakage.
+- Do not present simulation output as experimental confirmation.
+- For literature work, use the local curated knowledge base first when available and always follow with current external retrieval.

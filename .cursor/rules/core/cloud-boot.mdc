@@ -7,6 +7,7 @@ alwaysApply: true
 
 - Primary categories: `simulation`, `data-analysis`, `literature`, `writing`, `course-prep`, `chore`.
 - Prefer delegating to `.cursor/agents/<category>.md` when the task matches.
+- Use `.cursor/agents/fem.md` for electrofilling model/UI work and `.cursor/agents/website.md` for deployment; keep publication authorization separate from editing.
 - Put outputs in the matching folder; shared libraries go in `shared/`.
 - Cloud agents only see this git repo — no laptop-only paths unless documented.
 - Keep `.cursor/environment.json` lean. Verify plots with `python3 data-analysis/example_scientific_plot.py`.

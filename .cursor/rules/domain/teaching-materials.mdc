@@ -1,0 +1,15 @@
+---
+description: Evidence-grounded and learner-centered teaching materials
+globs: "course-prep/**/*.{md,py,txt,pptx,docx}"
+alwaysApply: false
+---
+
+# Teaching materials
+
+- Begin with learning objectives, prerequisites, and learner level.
+- Preserve course terminology, notation, sign conventions, and pedagogical sequence.
+- Verify factual and numerical claims with primary or authoritative sources; keep citations close to the relevant claim.
+- Separate established knowledge, current deployment, emerging research, and illustrative estimates.
+- Prefer concise slide text and legible figures that support the spoken or written explanation.
+- Preserve original binary files or first-run backups. Automated checks complement, but do not replace, visual review of PowerPoint and Word output.
+- Keep course-specific constraints in the relevant course folder rather than promoting them to global rules.
