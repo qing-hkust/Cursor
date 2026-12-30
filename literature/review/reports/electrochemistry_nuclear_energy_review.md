@@ -2,6 +2,8 @@
 
 **Focus:** Where electrochemical reactions, measurements, and cells are used across the nuclear fuel cycle: reactor coolant and materials, aqueous and molten-salt fuel treatment, uranium recovery from water, nuclear-coupled hydrogen electrolysis, and decontamination.
 
+**Companion note:** Fusion uses are reviewed in `electrochemistry_fusion_energy_review.md`.
+
 **Generated:** 2026-12-30 (Asia/Shanghai)
 
 **Library status:** This run is a Cloud agent. The laptop-only Zotero knowledge base and OneDrive corpus were not available, so no local-library query was performed. Every source below is **Not in library**. External retrieval used web search, publisher or agency pages, OpenAlex, Semantic Scholar, and Crossref. A title or abstract alone is not treated as full-text verification.
