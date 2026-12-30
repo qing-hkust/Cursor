@@ -2,7 +2,7 @@
 
 **Focus:** Where electrochemical reactions, cells, and potential measurements enter deuterium–tritium fusion: tritiated-water electrolysis, hydrogen-isotope separation, blanket chemistry, tritium sensing, and water-coolant corrosion potential.
 
-**Companion note:** Fission uses are reviewed in `electrochemistry_nuclear_energy_review.md`.
+**Companion note:** Fission uses are reviewed in `electrochemistry_nuclear_energy_review.md`. The four gaps on electrolyser life, isotope-separation throughput, FLiBe redox measurement, and ITER cooling-water potential are examined in `electrochemistry_fusion_open_questions_review.md`.
 
 **Generated:** 2026-12-30 (Asia/Shanghai)
 
